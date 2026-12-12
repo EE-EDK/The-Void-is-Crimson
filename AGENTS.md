@@ -41,4 +41,4 @@ Summary: do **not** infer "commit and push everything" unless the user explicitl
 
 Workspace-level agent rules: root `AGENTS.md` (`ENGINEERING-PROJECTS/AGENTS.md`)
 Category context: `ACTIVE-PROJECTS/web/AGENTS.md` / `ACTIVE-PROJECTS/web/CLAUDE.md`
-Technical Editor Protocol v5.4: `ENGINEERING-PROJECTS/templates/technical_editor_protocol_v5.4.md`
+Technical Editor Protocol v6.0: `ENGINEERING-PROJECTS/templates/technical_editor_protocol_v6.0.md`
